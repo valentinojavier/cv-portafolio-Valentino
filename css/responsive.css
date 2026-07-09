@@ -1,0 +1,632 @@
+/*==================================================
+        RESPONSIVE
+        Desktop First
+==================================================*/
+
+/*==============================
+      1200px
+==============================*/
+
+@media (max-width:1200px){
+
+    section{
+
+        width:min(95%,1100px);
+
+    }
+
+    .hero{
+
+        gap:50px;
+
+    }
+
+    .hero h1{
+
+        font-size:4.5rem;
+
+    }
+
+    .image-card{
+
+        width:380px;
+
+        height:470px;
+
+    }
+
+}
+
+/*==============================
+      992px
+==============================*/
+
+@media (max-width:992px){
+
+    .hero{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+        padding-top:140px;
+
+    }
+
+    .hero-content{
+
+        order:2;
+
+    }
+
+    .hero-image{
+
+        order:1;
+
+    }
+
+    .hero p{
+
+        margin:auto;
+
+        margin-bottom:35px;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+    .socials{
+
+        justify-content:center;
+
+    }
+
+    .about-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .about-text{
+
+        text-align:center;
+
+    }
+
+    .tech-grid{
+
+        grid-template-columns:repeat(3,1fr);
+
+    }
+
+    .stats{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .contact-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .footer-container{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+}
+
+/*==================================================
+                TABLETS
+==================================================*/
+
+@media (max-width:768px){
+
+    html{
+
+        font-size:15px;
+
+    }
+
+    section{
+
+        padding:90px 0;
+
+    }
+
+    /*=========================
+            NAVBAR
+    =========================*/
+
+    .navbar{
+
+        padding:15px 20px;
+
+    }
+
+    .logo{
+
+        font-size:20px;
+
+    }
+
+    #menuButton{
+
+        display:flex;
+
+        justify-content:center;
+
+        align-items:center;
+
+    }
+
+    .nav-menu{
+
+        position:fixed;
+
+        top:0;
+
+        right:-100%;
+
+        width:300px;
+
+        height:100vh;
+
+        background:rgba(13,17,23,.98);
+
+        backdrop-filter:blur(20px);
+
+        display:flex;
+
+        flex-direction:column;
+
+        justify-content:center;
+
+        align-items:center;
+
+        gap:35px;
+
+        transition:.4s ease;
+
+        z-index:1000;
+
+        border-left:1px solid rgba(255,255,255,.08);
+
+    }
+
+    .nav-menu.active{
+
+        right:0;
+
+    }
+
+    .nav-menu li{
+
+        list-style:none;
+
+    }
+
+    .nav-menu a{
+
+        font-size:1.2rem;
+
+    }
+
+    /*=========================
+            HERO
+    =========================*/
+
+    .hero{
+
+        min-height:auto;
+
+        gap:50px;
+
+    }
+
+    .hero h1{
+
+        font-size:3.4rem;
+
+    }
+
+    #typing{
+
+        font-size:1.3rem;
+
+    }
+
+    .image-card{
+
+        width:320px;
+
+        height:400px;
+
+    }
+
+    /*=========================
+            ABOUT
+    =========================*/
+
+    .about-cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    /*=========================
+            SKILLS
+    =========================*/
+
+    .tech-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    /*=========================
+            PROYECTOS
+    =========================*/
+
+    .projects-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    /*=========================
+            CERTIFICADOS
+    =========================*/
+
+    .certificate-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    /*=========================
+            TIMELINE
+    =========================*/
+
+    .timeline{
+
+        padding-left:40px;
+
+    }
+
+    .timeline-dot{
+
+        left:-38px;
+
+    }
+
+    .timeline-content{
+
+        padding:22px;
+
+    }
+
+}
+
+/*==================================================
+                MÓVILES
+==================================================*/
+
+@media (max-width:480px){
+
+    html{
+
+        font-size:14px;
+
+    }
+
+    section{
+
+        width:92%;
+
+        padding:70px 0;
+
+    }
+
+    /*=========================
+            NAVBAR
+    =========================*/
+
+    .navbar{
+
+        padding:12px 18px;
+
+        border-radius:18px;
+
+    }
+
+    .logo{
+
+        font-size:18px;
+
+    }
+
+    .logo span{
+
+        font-size:24px;
+
+    }
+
+    .nav-menu{
+
+        width:100%;
+
+    }
+
+    /*=========================
+            HERO
+    =========================*/
+
+    .hero{
+
+        padding-top:120px;
+
+        gap:40px;
+
+    }
+
+    .hero h1{
+
+        font-size:2.6rem;
+
+        line-height:1.15;
+
+    }
+
+    #typing{
+
+        font-size:1.1rem;
+
+        min-height:32px;
+
+    }
+
+    .hero p{
+
+        font-size:.95rem;
+
+        line-height:1.8;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        width:100%;
+
+    }
+
+    .hero-buttons a{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .image-card{
+
+        width:280px;
+
+        height:340px;
+
+    }
+
+    /*=========================
+            TÍTULOS
+    =========================*/
+
+    .section-header{
+
+        margin-bottom:50px;
+
+    }
+
+    .section-header h2{
+
+        font-size:2rem;
+
+    }
+
+    .section-header p{
+
+        font-size:.95rem;
+
+    }
+
+    /*=========================
+            CARDS
+    =========================*/
+
+    .tech-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .stats{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .stat-card{
+
+        padding:35px 20px;
+
+    }
+
+    .projects-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .certificate-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .project-body{
+
+        padding:22px;
+
+    }
+
+    .certificate-info{
+
+        padding:22px;
+
+    }
+
+    /*=========================
+            TIMELINE
+    =========================*/
+
+    .timeline{
+
+        padding-left:25px;
+
+    }
+
+    .timeline::before{
+
+        left:8px;
+
+    }
+
+    .timeline-dot{
+
+        left:-22px;
+
+        width:18px;
+
+        height:18px;
+
+        border-width:3px;
+
+    }
+
+    .timeline-content{
+
+        padding:18px;
+
+    }
+
+    /*=========================
+            CONTACTO
+    =========================*/
+
+    .contact-form{
+
+        padding:25px;
+
+    }
+
+    .contact-card{
+
+        padding:18px;
+
+    }
+
+    .contact-card i{
+
+        width:55px;
+
+        height:55px;
+
+        font-size:1.2rem;
+
+    }
+
+    /*=========================
+            FOOTER
+    =========================*/
+
+    .footer-container{
+
+        padding:40px 0;
+
+    }
+
+    .footer-social{
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+    }
+
+    /*=========================
+        BOTÓN SCROLL
+    =========================*/
+
+    #scrollTop{
+
+        right:20px;
+
+        bottom:20px;
+
+        width:50px;
+
+        height:50px;
+
+        border-radius:15px;
+
+    }
+
+}
+
+/*==================================================
+        PANTALLAS MUY GRANDES
+==================================================*/
+
+@media (min-width:1600px){
+
+    .hero{
+
+        max-width:1450px;
+
+    }
+
+    section{
+
+        max-width:1450px;
+
+    }
+
+}
+
+/*==================================================
+            REDUCIR ANIMACIONES
+==================================================*/
+
+@media (prefers-reduced-motion: reduce){
+
+    *{
+
+        animation:none !important;
+
+        transition:none !important;
+
+        scroll-behavior:auto !important;
+
+    }
+
+}
